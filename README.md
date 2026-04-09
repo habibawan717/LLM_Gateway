@@ -1,6 +1,6 @@
 # LLM Gateway
 
-This project includes a simple Flask application that uses Presidio for text analysis and anonymization.
+This is a LLM Gateway for security of AI
 
 ## Requirements
 
