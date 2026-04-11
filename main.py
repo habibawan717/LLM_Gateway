@@ -93,7 +93,7 @@ def process():
 
 
 
-    return jsonify({"result":mask_result.text, "Decision": "allow", "Latency": latency_ms})
+    return jsonify({"result":prompt, "Decision": "allow", "Latency": latency_ms})
 
 
 
